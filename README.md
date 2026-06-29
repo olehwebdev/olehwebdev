@@ -2,10 +2,10 @@
 
 #### I'm a Senior Software Engineer working in Poland but was born in Ukraine ✨
 
-- 🔭 I’m currently working on **A few platforms which are part of my design studio 😉**
+- 🔭 I’m currently working on **A few platforms, one for growth in social media and the second for feedback collection**
 - 🌱 I’m currently learning **Design, UI/UX**
 - 💬 Ask me about new work opportunities. 😄
-- 🏢 I'm currently working at **@SoftServe.**
+- 🏢 I'm currently working at **shaflex**
 - ⚙️ I use daily: `.js`, `.ts`, `.jsx`, `.tsx`, `.scss`, `.lua`, `Reactjs`, `Nestjs`, `Figma`.
 -  📫 Reach me: <a href="mailto:oleh.husiev.dev@gmail.com">oleh.husiev.dev@dev.com</a> 😄
 
