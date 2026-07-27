@@ -1,31 +1,129 @@
-### Hi there 👋
+<h1 align="center">Hi, I'm Oleh 👋</h1>
 
-#### I'm a Senior Software Engineer working in Poland but was born in Ukraine ✨
+<p align="center">
+  <b>Senior Software Engineer &amp; founder.</b> I build tools for people who create on the internet.<br/>
+  Based in Wrocław, Poland 🇵🇱 · born in Kharkiv, Ukraine 🇺🇦
+</p>
 
-- 🔭 I’m currently working on **A few platforms, one for growth in social media and the second for feedback collection**
-- 🌱 I’m currently learning **Design, UI/UX**
-- 💬 Ask me about new work opportunities. 😄
-- 🏢 I'm currently working at **shaflex**
-- ⚙️ I use daily: `.js`, `.ts`, `.jsx`, `.tsx`, `.scss`, `.lua`, `Reactjs`, `Nestjs`, `Figma`.
--  📫 Reach me: <a href="mailto:oleh.husiev.dev@gmail.com">oleh.husiev.dev@dev.com</a> 😄
+<p align="center">
+  <a href="https://www.linkedin.com/in/ogusev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/husievoleh"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://www.threads.com/@oleh.husiev"><img alt="Threads" src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white"></a>
+  <a href="https://bsky.app/profile/oleh-dev.bsky.social"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white"></a>
+  <a href="https://www.instagram.com/01eh.dev"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="mailto:oleh.husiev.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-**🔗 Connect with me**
+---
 
-<div styles="display: flex">
-    <a href="https://www.instagram.com/01eh.dev" target="_blank">
-    <img align="center" width="35" src="https://user-images.githubusercontent.com/10379680/211215310-7d696af4-05a9-4572-8085-802570785997.png" alt="01eh.dev" />
-  </a>
+About a decade of front-end and full-stack engineering, most of it lately spent
+on my own products. Both started as problems I had. Posting across half a dozen
+social networks had turned into unpaid admin work, and telling users what I'd
+shipped was somehow worse.
 
-<!--   <a href="https://www.linkedin.com/in/ogusev" target="_blank">
-      <img align="center" src="https://camo.githubusercontent.com/4f52a0822b4b54d54683626b1abd3b4d650688bc46a912999e221c8d2898626f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d3238324333343f6c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d303037374235" alt="ogusev" /></a> -->
+I build in public and ship small. Right now I'm mostly learning design and
+UI/UX, since the code stopped being the bottleneck a while ago.
 
-</div>
+<br/>
 
+## 🛠 What I'm building
 
-<!-- <details>
-  <summary><b>🛠️&nbsp;&nbsp;Languages&nbsp;and&nbsp;Tools</b></summary>
-  <br/>
-  <p align="left"> <a href="https://angular.io" target="_blank"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://cordova.apache.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/apache_cordova/apache_cordova-icon.svg" alt="apachecordova" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://gohugo.io/" target="_blank"> <img src="https://api.iconify.design/logos-hugo.svg" alt="hugo" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jekyllrb.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jekyllrb/jekyllrb-icon.svg" alt="jekyll" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://karma-runner.github.io/latest/index.html" target="_blank"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/karma.svg" alt="karma" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://github.com/puppeteer/puppeteer" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://travis-ci.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/travis-ci/travis-ci-icon.svg" alt="travisci" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Shaflex
 
-</details>
- -->
+<a href="https://www.shaflex.com">
+  <img src="https://cdn1.shaflex.com/assets/shaflex-cover.png" alt="Shaflex — post to X, Bluesky, Threads, Mastodon and LinkedIn from one editor" width="100%">
+</a>
+
+Write a post once, tailor it per network, schedule it, then see how it did.
+One editor, five platforms: **X, Bluesky, Threads, Mastodon and LinkedIn**.
+Each network's limits (characters, video length, attachments) get checked as
+you type, so a post can't fail at publish time for a reason you could have
+caught an hour earlier.
+
+Also in there: an image and animation studio, team workspaces with roles, a
+developer API, and a PWA with web push.
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind v4` `Redux Toolkit` `GraphQL + REST` `NestJS` `Playwright`
+
+<p>
+  <a href="https://www.shaflex.com"><img alt="Website" src="https://img.shields.io/badge/Website-shaflex.com-2563EB?style=flat-square"></a>
+  <a href="https://app.shaflex.com/signup"><img alt="Try it" src="https://img.shields.io/badge/Try%20it-free%20plan-16A34A?style=flat-square"></a>
+  <a href="https://www.shaflex.com/blog"><img alt="Blog" src="https://img.shields.io/badge/Blog-read-6B7280?style=flat-square"></a>
+</p>
+
+<br/>
+
+### Feedock
+
+<a href="https://feedock.com">
+  <img src="https://cdn1.shaflex.com/assets/feedock-cover.png?v=2" alt="Feedock — turn user feedback into shipped features" width="100%">
+</a>
+
+A feedback board, roadmap and changelog for small teams, with a task tracker
+attached so requests turn into actual work instead of sitting in a list. Users
+vote on what they want, you build it, they hear about it when it ships.
+
+Comes with an embeddable React widget, a macOS app, and an MCP server so an AI
+agent can triage the board for you.
+
+`Next.js` `TypeScript` `NestJS` `MCP` `Electron`
+
+<p>
+  <a href="https://feedock.com"><img alt="Website" src="https://img.shields.io/badge/Website-feedock.com-2563EB?style=flat-square"></a>
+  <a href="https://github.com/feedockapp/feedock-js"><img alt="npm packages" src="https://img.shields.io/badge/npm-%40feedock%2Freact%20%C2%B7%20%40feedock%2Fmcp-CB3837?style=flat-square&logo=npm&logoColor=white"></a>
+</p>
+
+<br/>
+
+## 📦 Open source
+
+| Project | What it is |
+| --- | --- |
+| **[Imgazilla](https://github.com/shaflexapp/Imgazilla)** | Figma plugin that generates favicons and optimizes images. Exports every icon size you need without leaving the file. ([API](https://github.com/shaflexapp/imgazilla-api)) |
+| **[reactify-figma](https://github.com/olehwebdev/reactify-figma)** | Boilerplate for Figma plugins with TypeScript, React, Redux Toolkit, Tailwind and shadcn/ui. The starting point I wish I'd had. |
+| **[feedock-js](https://github.com/feedockapp/feedock-js)** | Source for `@feedock/react` (embed a board, roadmap and changelog) and `@feedock/mcp` (MCP server). |
+
+<br/>
+
+## ⚙️ Tech I reach for
+
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white">
+  <img alt="Redux" src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
+</p>
+
+<br/>
+
+## 📊 GitHub
+
+<p align="center">
+  <a href="https://github.com/olehwebdev?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/olehwebdev?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=181717"></a>
+  <a href="https://github.com/olehwebdev?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/olehwebdev?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=181717&affiliations=OWNER%2CORGANIZATION_MEMBER"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=olehwebdev&theme=github-dark&hide_border=true&area=true">
+  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=olehwebdev&theme=github-compact&hide_border=true&area=true" width="100%">
+</picture>
+
+<br/>
+
+## 💬 Say hi
+
+Happy to talk about building products solo, cross-platform publishing, or what
+breaks when a side project meets real users.
+
+📫 **[oleh.husiev.dev@gmail.com](mailto:oleh.husiev.dev@gmail.com)**, or find me on
+[LinkedIn](https://www.linkedin.com/in/ogusev), [X](https://x.com/husievoleh),
+[Threads](https://www.threads.com/@oleh.husiev) and
+[Bluesky](https://bsky.app/profile/oleh-dev.bsky.social).
