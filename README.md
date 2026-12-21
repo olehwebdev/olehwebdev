@@ -75,6 +75,20 @@ agent can triage the board for you.
 
 <br/>
 
+### Fallowden
+
+<img src="assets/fallowden-cover.jpg" alt="Fallowden — a survivor with a bow outside a log cabin, with a cornfield, a windmill and a lake in late-afternoon light" width="100%">
+
+A top-down survival RPG for phones, in a stylized low-poly look. The world
+has fallen and the forest has taken it back. Scavenge abandoned places, hunt,
+craft your gear and build up a camp, then head out with other players.
+
+Godot on the client, a Rust server for online play. Still in development.
+
+`Godot 4` `GDScript` `Rust` `PostgreSQL` `Docker`
+
+<br/>
+
 ## 📦 Open source
 
 | Project | What it is |
